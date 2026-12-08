@@ -1,0 +1,4402 @@
+{
+  "startedAt": "2026-12-08T08:53:04.830Z",
+  "baseUrl": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+  "safety": "Read-only navigation; no form submissions or destructive actions.",
+  "accounts": [
+    {
+      "role": "SuperAdmin",
+      "email": "platform@clinicflow.local",
+      "pages": [
+        {
+          "label": "landing",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Platform Console"
+          ],
+          "bodyText": "ClinicFlow SAAS Platform administration Clinics Platform Pat Platform platform@clinicflow.local SuperAdmin Sign out Platform Console Signed in as platform@clinicflow.local — every clinic running on this ClinicFlow platform. + Add Clinic CLINICS 2 ACTIVE 2 SUSPENDED 0 TENANT REVENUE COLLECTED $1,987.00 CLINIC OWNER PLAN STATUS CREATED USERS PATIENTS APPOINTMENTS COLLECTED ACTIONS GreenCare Family Clinic admin@greencare.local Trial Monthly Yearly Active Oct 24, 2026 2 24 45 $1,499.00 Suspend Northgate Medical Clinic admin@northgate.local Trial Monthly Yearly Active Nov 17, 2026 2 10 13 $488.00 Suspend ClinicFlow — SaaS Edition platform console. Suspending a clinic signs its users out and blocks new sign-ins until it is activated again.",
+          "navItems": [
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "+ Add Clinic",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "text": "Trial Monthly Yearly",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": "Plan for GreenCare Family Clinic",
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": "Yearly",
+              "options": [
+                {
+                  "text": "Trial",
+                  "value": "Trial",
+                  "selected": false
+                },
+                {
+                  "text": "Monthly",
+                  "value": "Monthly",
+                  "selected": false
+                },
+                {
+                  "text": "Yearly",
+                  "value": "Yearly",
+                  "selected": true
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Suspend",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "text": "Trial Monthly Yearly",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": "Plan for Northgate Medical Clinic",
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": "Monthly",
+              "options": [
+                {
+                  "text": "Trial",
+                  "value": "Trial",
+                  "selected": false
+                },
+                {
+                  "text": "Monthly",
+                  "value": "Monthly",
+                  "selected": true
+                },
+                {
+                  "text": "Yearly",
+                  "value": "Yearly",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Suspend",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "mobileLanding": {
+        "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+        "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "headingText": [
+          "Platform Console"
+        ],
+        "bodyText": "ClinicFlow SAAS Platform Console Signed in as platform@clinicflow.local — every clinic running on this ClinicFlow platform. + Add Clinic CLINICS 2 ACTIVE 2 SUSPENDED 0 TENANT REVENUE COLLECTED $1,987.00 CLINIC OWNER PLAN STATUS CREATED USERS PATIENTS APPOINTMENTS COLLECTED ACTIONS GreenCare Family Clinic admin@greencare.local Trial Monthly Yearly Active Oct 24, 2026 2 24 45 $1,499.00 Suspend Northgate Medical Clinic admin@northgate.local Trial Monthly Yearly Active Nov 17, 2026 2 10 13 $488.00 Suspend ClinicFlow — SaaS Edition platform console. Suspending a clinic signs its users out and blocks new sign-ins until it is activated again.",
+        "navItems": [],
+        "controls": [
+          {
+            "tag": "button",
+            "type": "",
+            "text": "+ Add Clinic",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "href": null,
+            "disabled": false,
+            "required": false
+          },
+          {
+            "tag": "select",
+            "type": "",
+            "text": "Trial Monthly Yearly",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": "Plan for GreenCare Family Clinic",
+            "href": null,
+            "disabled": false,
+            "required": false,
+            "value": "Yearly",
+            "options": [
+              {
+                "text": "Trial",
+                "value": "Trial",
+                "selected": false
+              },
+              {
+                "text": "Monthly",
+                "value": "Monthly",
+                "selected": false
+              },
+              {
+                "text": "Yearly",
+                "value": "Yearly",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "type": "",
+            "text": "Suspend",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "href": null,
+            "disabled": false,
+            "required": false
+          },
+          {
+            "tag": "select",
+            "type": "",
+            "text": "Trial Monthly Yearly",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": "Plan for Northgate Medical Clinic",
+            "href": null,
+            "disabled": false,
+            "required": false,
+            "value": "Monthly",
+            "options": [
+              {
+                "text": "Trial",
+                "value": "Trial",
+                "selected": false
+              },
+              {
+                "text": "Monthly",
+                "value": "Monthly",
+                "selected": true
+              },
+              {
+                "text": "Yearly",
+                "value": "Yearly",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "tag": "button",
+            "type": "",
+            "text": "Suspend",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "href": null,
+            "disabled": false,
+            "required": false
+          }
+        ],
+        "forms": [],
+        "animations": [
+          {
+            "tag": "button",
+            "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionDuration": "0.15s"
+          },
+          {
+            "tag": "button",
+            "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionDuration": "0.15s"
+          },
+          {
+            "tag": "button",
+            "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+            "animationName": "none",
+            "animationDuration": "0s",
+            "transitionDuration": "0.15s"
+          }
+        ]
+      }
+    },
+    {
+      "role": "GreenCare-Admin",
+      "email": "admin@greencare.local",
+      "pages": [],
+      "errors": [
+        {
+          "issue": "page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://clinicflow-saas-sagit.sgait-global.workers.dev/\nCall log:\n\u001b[2m  - navigating to \"https://clinicflow-saas-sagit.sgait-global.workers.dev/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at visibleLogin (C:\\Users\\bundling_2\\clinicflow-reference-browser\\audit-all.js:67:14)\n    at C:\\Users\\bundling_2\\clinicflow-reference-browser\\audit-all.js:423:15"
+        }
+      ]
+    },
+    {
+      "role": "GreenCare-Receptionist",
+      "email": "staff@greencare.local",
+      "pages": [],
+      "errors": [
+        {
+          "issue": "page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://clinicflow-saas-sagit.sgait-global.workers.dev/\nCall log:\n\u001b[2m  - navigating to \"https://clinicflow-saas-sagit.sgait-global.workers.dev/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at visibleLogin (C:\\Users\\bundling_2\\clinicflow-reference-browser\\audit-all.js:67:14)\n    at C:\\Users\\bundling_2\\clinicflow-reference-browser\\audit-all.js:423:15"
+        }
+      ]
+    },
+    {
+      "role": "Northgate-Admin",
+      "email": "admin@northgate.local",
+      "pages": [
+        {
+          "label": "landing",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Northgate Medical Clinic",
+            "Today's appointments",
+            "Doctors seen today",
+            "Recent activity"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Northgate Medical Clinic Dec 8, 2026 · Front-desk overview REGISTERED PATIENTS 10 10 consultations recorded APPOINTMENTS TODAY 4 2 completed · 2 still booked REVENUE TODAY $139.00 Payments collected today OUTSTANDING DUES $223.00 5 invoices with a balance Today's appointments Open appointments → 08:30 Carlos Ortiz Dr. Elena Brooks · Follow-up visit Completed 09:00 Fatima Haddad Dr. Elena Brooks · Follow-up visit Booked 09:00 Ivan Petrov Dr. Priya Nair · Follow-up visit Completed 09:20 Ruth Kimani Dr. Priya Nair · Follow-up visit Booked Doctors seen today Dr. Elena Brooks 1/2 seen Dr. Ken Watanabe No appointments Dr. Priya Nair 1/2 seen 3 active doctors of 3 on the roster. Recent activity appointment Appointment APT-1013 booked — Ruth Kimani with Dr. Priya Nair, 2026-12-08 09:20. Dec 8, 2026 billing Payment PAY-1008 recorded — 72 toward INV-1010 (Ivan Petrov). Dec 8, 2026 billing Invoice INV-1010 issued to Ivan Petrov — total 72. Dec 8, 2026 visit Visit VIS-1010 completed — Ivan Petrov with Dr. Priya Nair (0 prescription lines). Dec 8, 2026 appointment Appointment APT-1012 booked — Ivan Petrov with Dr. Priya Nair, 2026-12-08 09:00. Dec 8, 2026 appointment Appointment APT-1011 booked — Fatima Haddad with Dr. Elena Brooks, 2026-12-08 09:00. Dec 8, 2026 billing Payment PAY-1007 recorded — 67 toward INV-1009 (Carlos Ortiz). Dec 8, 2026 billing Invoice INV-1009 issued to Carlos Ortiz — total 67. Dec 8, 2026 ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Open appointments →",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Dashboard",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Northgate Medical Clinic",
+            "Today's appointments",
+            "Doctors seen today",
+            "Recent activity"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Northgate Medical Clinic Dec 8, 2026 · Front-desk overview REGISTERED PATIENTS 10 10 consultations recorded APPOINTMENTS TODAY 4 2 completed · 2 still booked REVENUE TODAY $139.00 Payments collected today OUTSTANDING DUES $223.00 5 invoices with a balance Today's appointments Open appointments → 08:30 Carlos Ortiz Dr. Elena Brooks · Follow-up visit Completed 09:00 Fatima Haddad Dr. Elena Brooks · Follow-up visit Booked 09:00 Ivan Petrov Dr. Priya Nair · Follow-up visit Completed 09:20 Ruth Kimani Dr. Priya Nair · Follow-up visit Booked Doctors seen today Dr. Elena Brooks 1/2 seen Dr. Ken Watanabe No appointments Dr. Priya Nair 1/2 seen 3 active doctors of 3 on the roster. Recent activity appointment Appointment APT-1013 booked — Ruth Kimani with Dr. Priya Nair, 2026-12-08 09:20. Dec 8, 2026 billing Payment PAY-1008 recorded — 72 toward INV-1010 (Ivan Petrov). Dec 8, 2026 billing Invoice INV-1010 issued to Ivan Petrov — total 72. Dec 8, 2026 visit Visit VIS-1010 completed — Ivan Petrov with Dr. Priya Nair (0 prescription lines). Dec 8, 2026 appointment Appointment APT-1012 booked — Ivan Petrov with Dr. Priya Nair, 2026-12-08 09:00. Dec 8, 2026 appointment Appointment APT-1011 booked — Fatima Haddad with Dr. Elena Brooks, 2026-12-08 09:00. Dec 8, 2026 billing Payment PAY-1007 recorded — 67 toward INV-1009 (Carlos Ortiz). Dec 8, 2026 billing Invoice INV-1009 issued to Carlos Ortiz — total 67. Dec 8, 2026 ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Open appointments →",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Patients",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Patients"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Patients 10 registered patients. Patient IDs (PAT-…) are assigned automatically and never repeat. Export CSV Register patient PATIENT ID NAME AGE / GENDER CONTACT BALANCE DUE PAT-1001 Hannah Brooks Registered Sep 9, 2026 64 yrs · Female +1 (555) 0420-5100 ngpatient1@example.com — Edit Delete PAT-1002 George Mensah Registered Sep 13, 2026 59 yrs · Male +1 (555) 0421-5117 ngpatient2@example.com $25.00 due Edit Delete PAT-1003 Mei Ling Registered Sep 17, 2026 54 yrs · Female +1 (555) 0422-5134 ngpatient3@example.com $67.00 due Edit Delete PAT-1004 Carlos Ortiz Registered Sep 21, 2026 49 yrs · Male +1 (555) 0423-5151 ngpatient4@example.com — Edit Delete PAT-1005 Fatima Haddad Registered Sep 25, 2026 44 yrs · Female +1 (555) 0424-5168 ngpatient5@example.com $51.00 due Edit Delete PAT-1006 Ivan Petrov Registered Sep 29, 2026 39 yrs · Male +1 (555) 0425-5185 ngpatient6@example.com $50.00 due Edit Delete PAT-1007 Ruth Kimani Registered Oct 3, 2026 34 yrs · Female +1 (555) 0426-5202 ngpatient7@example.com — Edit Delete PAT-1008 Kenji Sato Registered Oct 7, 2026 29 yrs · Male +1 (555) 0427-5219 ngpatient8@example.com $30.00 due Edit Delete PAT-1009 Alma Reyes Registered Oct 11, 2026 24 yrs · Female +1 (555) 0428-5236 ngpatient9@example.com — Edit Delete PAT-1010 Peter Novak Registered Oct 15, 2026 19 yrs · Male +1 (555) 0429-5253 ngpatient10@example.com — Edit Delete ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Export CSV",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Register patient",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "input",
+              "type": "",
+              "text": "Search by name, patient ID or phone…",
+              "name": null,
+              "placeholder": "Search by name, patient ID or phone…",
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": ""
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Hannah Brooks",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "George Mensah",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Mei Ling",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Carlos Ortiz",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Fatima Haddad",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Ivan Petrov",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Ruth Kimani",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Kenji Sato",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Alma Reyes",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Peter Novak",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Doctors",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Doctors"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Doctors 3 active doctors. Appointments can only be booked inside a doctor's working days and hours. Add doctor DOCTOR SCHEDULE FEE APPOINTMENTS TODAY STATUS Dr. Elena Brooks Family Medicine · e.brooks@northgate.example Mon, Tue, Wed, Thu, Fri 08:30–12:30 · 30 min slots $45.00 6 Working Active Edit Delete Dr. Ken Watanabe Internal Medicine · k.watanabe@northgate.example Mon, Wed, Fri, Sat 09:00–13:00 · 30 min slots $60.00 3 Off Active Edit Delete Dr. Priya Nair Pediatrics · p.nair@northgate.example Tue, Thu, Sat 09:00–12:00 · 20 min slots $50.00 4 Working Active Edit Delete ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Add doctor",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Appointments",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Appointments"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Appointments Book against each doctor's schedule — double-booking is refused by the server, and a cancelled slot can be booked again. Book appointment All doctors Dr. Elena Brooks Dr. Ken Watanabe Dr. Priya Nair Dec 8, 2026 — 4 appointments TIME NO. PATIENT DOCTOR REASON STATUS 08:30 APT-1010 Carlos Ortiz Dr. Elena Brooks Follow-up visit Completed 09:00 APT-1011 Fatima Haddad Dr. Elena Brooks Follow-up visit Booked Complete visit No-show Cancel 09:00 APT-1012 Ivan Petrov Dr. Priya Nair Follow-up visit Completed 09:20 APT-1013 Ruth Kimani Dr. Priya Nair Follow-up visit Booked Complete visit No-show Cancel ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Book appointment",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "input",
+              "type": "date",
+              "text": "",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": "2026-12-08"
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "text": "All doctors Dr. Elena Brooks Dr. Ken Watanabe Dr. Priya Nair",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": "all",
+              "options": [
+                {
+                  "text": "All doctors",
+                  "value": "all",
+                  "selected": true
+                },
+                {
+                  "text": "Dr. Elena Brooks",
+                  "value": "doc_ng_brooks",
+                  "selected": false
+                },
+                {
+                  "text": "Dr. Ken Watanabe",
+                  "value": "doc_ng_watanabe",
+                  "selected": false
+                },
+                {
+                  "text": "Dr. Priya Nair",
+                  "value": "doc_ng_nair",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Complete visit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "No-show",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Cancel",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Complete visit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "No-show",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Cancel",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Visits",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Visits"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Visits 10 consultations recorded. Visit records are created when an appointment is completed and are never edited. VISIT DATE PATIENT DOCTOR PRESCRIPTION BILLED VIS-1009 Dec 8, 2026 Carlos Ortiz Dr. Elena Brooks — INV-1009 · $67.00 View VIS-1010 Dec 8, 2026 Ivan Petrov Dr. Priya Nair — INV-1010 · $72.00 View VIS-1008 Dec 7, 2026 Kenji Sato Dr. Ken Watanabe — INV-1008 · $60.00 View VIS-1007 Dec 7, 2026 Ruth Kimani Dr. Elena Brooks — INV-1007 · $100.00 View VIS-1005 Dec 5, 2026 Fatima Haddad Dr. Ken Watanabe — INV-1005 · $102.00 View VIS-1006 Dec 5, 2026 Ivan Petrov Dr. Priya Nair — INV-1006 · $50.00 View VIS-1004 Dec 4, 2026 Carlos Ortiz Dr. Ken Watanabe — INV-1004 · $60.00 View VIS-1003 Dec 4, 2026 Mei Ling Dr. Elena Brooks — INV-1003 · $67.00 View VIS-1002 Dec 3, 2026 George Mensah Dr. Priya Nair — INV-1002 · $50.00 View VIS-1001 Dec 3, 2026 Hannah Brooks Dr. Elena Brooks — INV-1001 · $83.00 View ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "input",
+              "type": "",
+              "text": "Search by patient, doctor or visit number…",
+              "name": null,
+              "placeholder": "Search by patient, doctor or visit number…",
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": ""
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "View",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Billing $223.00",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Billing"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Billing $223.00 outstanding across the clinic. Invoices and payments are permanent records — they are never edited or deleted. Export payments CSV Issue invoice All invoices Unpaid Partially Paid Paid INVOICE PATIENT ISSUED TOTAL PAID DUE STATUS INV-1010 VIS-1010 Ivan Petrov Dec 8, 2026 $72.00 $72.00 $0.00 Paid INV-1009 VIS-1009 Carlos Ortiz Dec 8, 2026 $67.00 $67.00 $0.00 Paid INV-1008 VIS-1008 Kenji Sato Dec 7, 2026 $60.00 $30.00 $30.00 Partially Paid Record payment INV-1007 VIS-1007 Ruth Kimani Dec 7, 2026 $100.00 $100.00 $0.00 Paid INV-1006 VIS-1006 Ivan Petrov Dec 5, 2026 $50.00 $0.00 $50.00 Unpaid Record payment INV-1005 VIS-1005 Fatima Haddad Dec 5, 2026 $102.00 $51.00 $51.00 Partially Paid Record payment INV-1004 VIS-1004 Carlos Ortiz Dec 4, 2026 $60.00 $60.00 $0.00 Paid INV-1003 VIS-1003 Mei Ling Dec 4, 2026 $67.00 $0.00 $67.00 Unpaid Record payment INV-1002 VIS-1002 George Mensah Dec 3, 2026 $50.00 $25.00 $25.00 Partially Paid Record payment INV-1001 VIS-1001 Hannah Brooks Dec 3, 2026 $83.00 $83.00 $0.00 Paid ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Export payments CSV",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Issue invoice",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "text": "All invoices Unpaid Partially Paid Paid",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": "all",
+              "options": [
+                {
+                  "text": "All invoices",
+                  "value": "all",
+                  "selected": true
+                },
+                {
+                  "text": "Unpaid",
+                  "value": "Unpaid",
+                  "selected": false
+                },
+                {
+                  "text": "Partially Paid",
+                  "value": "Partially Paid",
+                  "selected": false
+                },
+                {
+                  "text": "Paid",
+                  "value": "Paid",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1010",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1009",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1008",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Record payment",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1007",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1006",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Record payment",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1005",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Record payment",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1004",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1003",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Record payment",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1002",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Record payment",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "INV-1001",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Services & Prices",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Services & prices"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Services & prices The clinic's priced services and tests. Services are added to invoices from the Billing page at the price shown here. Add service SERVICE DESCRIPTION PRICE ON INVOICES Blood Glucose Test Finger-prick glucose measurement. $10.00 0 Edit Delete Blood Test Panel Standard blood panel, sample taken in-clinic. $38.00 1 Edit Delete Chest X-Ray Single-view chest X-ray. $42.00 1 Edit Delete ECG 12-lead electrocardiogram, recorded in-clinic. $22.00 3 Edit Delete Ultrasound Scan Abdominal ultrasound scan. $55.00 1 Edit Delete Vaccination (administration) Administration of a scheduled vaccine dose. $18.00 0 Edit Delete ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Add service",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Expenses",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Expenses"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Expenses Rent, salaries and the day-to-day costs of running the clinic. + Add Expense THIS MONTH $310.95 ALL TIME · 3 RECORDS $1,510.95 DATE CATEGORY DESCRIPTION PAID BY AMOUNT ACTIONS Dec 7, 2026 Utilities Electricity and water bill Card $96.35 EditDelete Dec 4, 2026 Medical Supplies Gloves, dressings and test kits Cash $214.60 EditDelete Nov 29, 2026 Rent Monthly clinic rent Card $1,200.00 EditDelete ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "+ Add Expense",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Edit",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Delete",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        },
+        {
+          "label": "Settings",
+          "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+          "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+          "viewport": {
+            "width": 1440,
+            "height": 950
+          },
+          "headingText": [
+            "Settings",
+            "Clinic",
+            "Backup & restore",
+            "Staff accounts",
+            "Data controls",
+            "About ClinicFlow — SaaS Edition"
+          ],
+          "bodyText": "ClinicFlow SAAS Clinic Management Platform Dashboard Patients Doctors Appointments Visits Billing $223.00 Services & Prices Expenses Settings Northgate Medical Clinic Northgate Medical Clinic Monthly Grace Liu admin@northgate.local Admin Sign out Settings Clinic details, staff accounts, data backup and data controls. Admin accounts only. Clinic CLINIC NAME Save settings The clinic name appears on the dashboard, receipts and visit summaries. Backup & restore The backup is a single JSON file with the whole clinic: 10 patients, 3 doctors, 10 invoices and 8 payments. Keep it somewhere safe — account passwords are never part of it. Download backup Import backup Staff accounts Accounts for THIS clinic only — they sign in with their own email and land in this clinic's data, never another clinic's. Admins can change settings and delete records; Receptionists run the clinic day. Grace Liu (you) admin@northgate.local Admin Tom Becker staff@northgate.local Receptionist Remove STAFF NAME EMAIL (SIGN-IN) PASSWORD ROLE Receptionist Admin Add staff account Data controls Reset this clinic back to a fresh start (an empty clinic with the same name), or erase everything and start from an empty system. Other clinics on the platform are never affected. Reset to fresh start Erase all data Erasing removes patients, doctors, services, appointments, visits, invoices, payments and expenses. Your sign-in accounts are managed by the server and are never erased. About ClinicFlow — SaaS Edition ClinicFlow — SaaS Edition is a multi-tenant clinic management platform built with React, Vite and Tailwind CSS, backed by a small Node server (Express) with a JSON API. Every clinic (tenant) has its own doctors, patients, appointments, billing and accounts; isolation and role rules are enforced on the server on every request (see docs/SECURITY.md). Run it with npm start, or deploy the demo bundle to Netlify, where the same API runs as a serverless function. ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+          "navItems": [
+            "Dashboard",
+            "Patients",
+            "Doctors",
+            "Appointments",
+            "Visits",
+            "Billing $223.00",
+            "Services & Prices",
+            "Expenses",
+            "Settings",
+            "Sign out"
+          ],
+          "controls": [
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Dashboard",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Patients",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Doctors",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Appointments",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Visits",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Billing $223.00",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Services & Prices",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Expenses",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Sign out",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "input",
+              "type": "",
+              "text": "",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": true,
+              "value": "Northgate Medical Clinic"
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "text": "Save settings",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Download backup",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Import backup",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Remove",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "input",
+              "type": "",
+              "text": "",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": true,
+              "value": ""
+            },
+            {
+              "tag": "input",
+              "type": "email",
+              "text": "",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": true,
+              "value": ""
+            },
+            {
+              "tag": "input",
+              "type": "password",
+              "text": "",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": true,
+              "value": ""
+            },
+            {
+              "tag": "select",
+              "type": "",
+              "text": "Receptionist Admin",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false,
+              "value": "Receptionist",
+              "options": [
+                {
+                  "text": "Receptionist",
+                  "value": "Receptionist",
+                  "selected": true
+                },
+                {
+                  "text": "Admin",
+                  "value": "Admin",
+                  "selected": false
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "text": "Add staff account",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Reset to fresh start",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            },
+            {
+              "tag": "button",
+              "type": "",
+              "text": "Erase all data",
+              "name": null,
+              "placeholder": null,
+              "ariaLabel": null,
+              "href": null,
+              "disabled": false,
+              "required": false
+            }
+          ],
+          "forms": [
+            {
+              "index": 0,
+              "action": null,
+              "method": "get",
+              "fields": [
+                {
+                  "tag": "input",
+                  "type": "text",
+                  "name": "",
+                  "label": "CLINIC NAME",
+                  "placeholder": "",
+                  "required": true
+                }
+              ]
+            },
+            {
+              "index": 1,
+              "action": null,
+              "method": "get",
+              "fields": [
+                {
+                  "tag": "input",
+                  "type": "text",
+                  "name": "",
+                  "label": "STAFF NAME",
+                  "placeholder": "",
+                  "required": true
+                },
+                {
+                  "tag": "input",
+                  "type": "email",
+                  "name": "",
+                  "label": "EMAIL (SIGN-IN)",
+                  "placeholder": "",
+                  "required": true
+                },
+                {
+                  "tag": "input",
+                  "type": "password",
+                  "name": "",
+                  "label": "PASSWORD",
+                  "placeholder": "",
+                  "required": true
+                },
+                {
+                  "tag": "select",
+                  "type": "select-one",
+                  "name": "",
+                  "label": "ROLE Receptionist Admin",
+                  "placeholder": "",
+                  "required": false,
+                  "options": [
+                    "Receptionist",
+                    "Admin"
+                  ]
+                }
+              ]
+            }
+          ],
+          "animations": [
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors text-slate-300 hover:bg-slate-",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "flex w-full items-center gap-3 rounded-lg px-3 py-2 text-sm font-medium transition-colors bg-teal-600 text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "rounded-lg px-2 py-1 text-xs font-medium text-slate-300 transition-colors hover:bg-slate-800 hover:text-white",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            },
+            {
+              "tag": "button",
+              "className": "inline-flex items-center justify-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:cu",
+              "animationName": "none",
+              "animationDuration": "0s",
+              "transitionDuration": "0.15s"
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "mobileLanding": {
+        "title": "ClinicFlow — SaaS Edition — Sign in · Multi-Tenant Clinic Management Platform",
+        "url": "https://clinicflow-saas-sagit.sgait-global.workers.dev/",
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "headingText": [
+          "Northgate Medical Clinic",
+          "Today's appointments",
+          "Doctors seen today",
+          "Recent activity"
+        ],
+        "bodyText": "ClinicFlow SAAS Northgate Medical Clinic Dec 8, 2026 · Front-desk overview REGISTERED PATIENTS 10 10 consultations recorded APPOINTMENTS TODAY 4 2 completed · 2 still booked REVENUE TODAY $139.00 Payments collected today OUTSTANDING DUES $223.00 5 invoices with a balance Today's appointments Open appointments → 08:30 Carlos Ortiz Dr. Elena Brooks · Follow-up visit Completed 09:00 Fatima Haddad Dr. Elena Brooks · Follow-up visit Booked 09:00 Ivan Petrov Dr. Priya Nair · Follow-up visit Completed 09:20 Ruth Kimani Dr. Priya Nair · Follow-up visit Booked Doctors seen today Dr. Elena Brooks 1/2 seen Dr. Ken Watanabe No appointments Dr. Priya Nair 1/2 seen 3 active doctors of 3 on the roster. Recent activity appointment Appointment APT-1013 booked — Ruth Kimani with Dr. Priya Nair, 2026-12-08 09:20. Dec 8, 2026 billing Payment PAY-1008 recorded — 72 toward INV-1010 (Ivan Petrov). Dec 8, 2026 billing Invoice INV-1010 issued to Ivan Petrov — total 72. Dec 8, 2026 visit Visit VIS-1010 completed — Ivan Petrov with Dr. Priya Nair (0 prescription lines). Dec 8, 2026 appointment Appointment APT-1012 booked — Ivan Petrov with Dr. Priya Nair, 2026-12-08 09:00. Dec 8, 2026 appointment Appointment APT-1011 booked — Fatima Haddad with Dr. Elena Brooks, 2026-12-08 09:00. Dec 8, 2026 billing Payment PAY-1007 recorded — 67 toward INV-1009 (Carlos Ortiz). Dec 8, 2026 billing Invoice INV-1009 issued to Carlos Ortiz — total 67. Dec 8, 2026 ClinicFlow — an administrative system for appointments, records and billing. Data is stored on the server; every change is verified against your account's role. Export a backup from Settings any time.",
+        "navItems": [],
+        "controls": [
+          {
+            "tag": "button",
+            "type": "",
+            "text": "Toggle menu",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": "Toggle menu",
+            "href": null,
+            "disabled": false,
+            "required": false
+          },
+          {
+            "tag": "button",
+            "type": "",
+            "text": "Open appointments →",
+            "name": null,
+            "placeholder": null,
+            "ariaLabel": null,
+            "href": null,
+            "disabled": false,
+            "required": false
+          }
+        ],
+        "forms": [],
+        "animations": []
+      }
+    },
+    {
+      "role": "Northgate-Receptionist",
+      "email": "staff@northgate.local",
+      "pages": [],
+      "errors": [
+        {
+          "issue": "page.goto: net::ERR_QUIC_PROTOCOL_ERROR at https://clinicflow-saas-sagit.sgait-global.workers.dev/\nCall log:\n\u001b[2m  - navigating to \"https://clinicflow-saas-sagit.sgait-global.workers.dev/\", waiting until \"domcontentloaded\"\u001b[22m\n\n    at visibleLogin (C:\\Users\\bundling_2\\clinicflow-reference-browser\\audit-all.js:67:14)\n    at C:\\Users\\bundling_2\\clinicflow-reference-browser\\audit-all.js:423:15"
+        }
+      ]
+    }
+  ]
+}
